@@ -1,16 +1,26 @@
-## Hi there 👋
+# Exauce Mbuyi
 
-<!--
-**ExauceM/ExauceM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Honours student in Statistics and Data Science at the University of Cape Town. I build models
+from first principles, across quantitative finance, machine learning, optimisation and
+multivariate statistics.
 
-Here are some ideas to get you started:
+## Quantitative Finance
+- [VolGAN: Implied Volatility Surfaces](https://github.com/ExauceM/VolGAN-Implied-Volatility) —
+  from-scratch PyTorch GAN simulating S&P 500 and Nasdaq-100 volatility surfaces · Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Machine Learning
+- [Cape Town Airbnb High-Price Classification](https://github.com/ExauceM/Cape-Town-Airbnb-High-Price-Classification) —
+  elastic-net, random forest, GBM and KNN compared; tuned GBM reaches 0.97 test AUROC · R
+
+## Optimisation & Decision Modelling
+- [Healthcare Procedure Mix](https://github.com/ExauceM/Health-Care-Linear-Programming) —
+  linear programming trade-off between hospital revenue and patient benefit · R
+- [Rent or Buy Decision Model](https://github.com/ExauceM/Decision-Model-Rent-or-Buy-a-House) —
+  interactive affordability model for South African home loans and rentals · R
+
+## Multivariate Statistics
+- [Firm Profitability: Canonical Correlation Analysis](https://github.com/ExauceM/Firm-Profitability-Canonical-Correlation-Analysis) —
+  CCA from first principles on 1,000 firms; canonical correlation 0.75 · R
+
+## Tools
+Python (PyTorch, NumPy, pandas, scikit-learn) · R (tidyverse, caret, glmnet) · Git
