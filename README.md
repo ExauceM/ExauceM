@@ -33,7 +33,7 @@ multivariate statistics.
 
 | Repository | Description | Language |
 |---|---|---|
-| [data-structures-and-algorithms](https://github.com/ExauceM/data-structures-and-algorithms) | Data structures implemented from scratch, and problem solutions grouped by technique, with time and space complexity for each | Python |
+| [Data-Structures-And-Algorithms](https://github.com/ExauceM/data-structures-and-algorithms) | Data structures implemented from scratch, and problem solutions grouped by technique, with time and space complexity for each | Python |
 
 ## Tools
 Python (PyTorch, NumPy, pandas, scikit-learn) · R (tidyverse, caret, glmnet) · Git
