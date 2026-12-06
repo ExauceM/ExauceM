@@ -9,6 +9,7 @@ multivariate statistics.
 | Repository | Description | Language |
 |---|---|---|
 | [VolGAN: Implied Volatility Surfaces](https://github.com/ExauceM/VolGAN-Implied-Volatility) | From-scratch PyTorch GAN simulating S&P 500 and Nasdaq-100 volatility surfaces | Python |
+| [Numerical Methods in Finance](https://github.com/ExauceM/Numerical-Methods-in-Finance) | Numerical methods built from first principles and checked against built-in routines: interpolation, with more to follow | MATLAB |
 
 ## Machine Learning
 
