@@ -5,24 +5,31 @@ from first principles, across quantitative finance, machine learning, optimisati
 multivariate statistics.
 
 ## Quantitative Finance
-- [VolGAN: Implied Volatility Surfaces](https://github.com/ExauceM/VolGAN-Implied-Volatility) —
-  from-scratch PyTorch GAN simulating S&P 500 and Nasdaq-100 volatility surfaces · Python
+
+| Repository | Description | Language |
+|---|---|---|
+| [VolGAN: Implied Volatility Surfaces](https://github.com/ExauceM/VolGAN-Implied-Volatility) | From-scratch PyTorch GAN simulating S&P 500 and Nasdaq-100 volatility surfaces | Python |
 
 ## Machine Learning
-- [Cape Town Airbnb High-Price Classification](https://github.com/ExauceM/Cape-Town-Airbnb-High-Price-Classification) —
-  elastic-net, random forest, GBM and KNN compared; tuned GBM reaches 0.97 test AUROC · R
+
+| Repository | Description | Language |
+|---|---|---|
+| [Cape Town Airbnb High-Price Classification](https://github.com/ExauceM/Cape-Town-Airbnb-High-Price-Classification) | Elastic-net, random forest, GBM and KNN compared; tuned GBM reaches 0.97 test AUROC | R |
 
 ## Optimisation & Decision Modelling
-- [Healthcare Procedure Mix](https://github.com/ExauceM/Health-Care-Linear-Programming) —
-  linear programming trade-off between hospital revenue and patient benefit · R
-- [Rent or Buy Decision Model](https://github.com/ExauceM/Decision-Model-Rent-or-Buy-a-House) —
-  interactive affordability model for South African home loans and rentals · R
+
+| Repository | Description | Language |
+|---|---|---|
+| [Healthcare Procedure Mix](https://github.com/ExauceM/Health-Care-Linear-Programming) | Linear programming trade-off between hospital revenue and patient benefit | R |
+| [Rent or Buy Decision Model](https://github.com/ExauceM/Decision-Model-Rent-or-Buy-a-House) | Interactive affordability model for South African home loans and rentals | R |
 
 ## Multivariate Statistics
-- [Firm Profitability: Canonical Correlation Analysis](https://github.com/ExauceM/Firm-Profitability-Canonical-Correlation-Analysis) —
-  CCA from first principles on 1,000 firms; canonical correlation 0.75 · R
 
-### Data Structures & Algorithms
+| Repository | Description | Language |
+|---|---|---|
+| [Firm Profitability: Canonical Correlation Analysis](https://github.com/ExauceM/Firm-Profitability-Canonical-Correlation-Analysis) | CCA from first principles on 1,000 firms; canonical correlation 0.75 | R |
+
+## Data Structures & Algorithms
 
 | Repository | Description | Language |
 |---|---|---|
